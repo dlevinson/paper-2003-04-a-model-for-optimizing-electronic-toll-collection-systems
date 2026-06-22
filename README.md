@@ -1,5 +1,9 @@
 # A Model for Optimizing Electronic Toll Collection Systems
 
+## Contribution
+
+This paper develops a welfare-maximizing model for electronic toll collection deployment that jointly determines the number of dedicated lanes and the user discount. Applied to California's Carquinez Bridge, the model captures adoption costs, queuing delay, agency revenue, fuel use, and pollution to identify a balanced design for equipped and unequipped travelers.
+
 ## Package Status
 
 This package is ready for public GitHub upload review. The earlier `NOTHING-TO-DO` classification was stale: direct inspection of the PATH-ETC folder found the electronic toll collection model workbooks, Carquinez Bridge input workbook, and the model user manual that match the published paper.
